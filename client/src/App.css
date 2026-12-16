@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7f6;
+  color: #222;
+}
+
+.app-container {
+  width: 90%;
+  max-width: 850px;
+  margin: 40px auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #198754;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #666;
+}
+
+h2 {
+  margin-top: 25px;
+  color: #333;
+}
+
+form {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button[type="submit"] {
+  background-color: #198754;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: #146c43;
+}
+
+.expense-item {
+  background: white;
+  padding: 18px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+}
+
+.expense-item h3 {
+  margin-top: 0;
+}
+
+.delete-button {
+  background-color: #dc3545;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    width: 94%;
+    margin: 20px auto;
+  }
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+form input,
+form select {
+  display: block;
+  width: 100%;
+  margin: 0 0 15px;
+}
+
+form button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.expense-item h3 {
+  color: #198754;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.expense-item p {
+  color: #555;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.expense-item .delete-button {
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+
+.expense-item .delete-button:hover {
+  background-color: #b02a37;
+}
+
+.total-card {
+  background-color: white;
+  padding: 22px;
+  margin-top: 25px;
+  border-radius: 10px;
+  border-left: 5px solid #198754;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.total-card p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.total-card h2 {
+  color: #198754;
+  font-size: 28px;
+  margin: 10px 0 0;
+}
