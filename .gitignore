@@ -1,10 +1,71 @@
-# Environment variables
-server/.env
 
-# Dependencies
+# =====================================
+# ENVIRONMENT VARIABLES & SECRETS
+# =====================================
+.env
+.env.*
+!.env.example
+
+# Explicit environment files
+server/.env
+client/.env
+client/.env.local
+
+# =====================================
+# DEPENDENCIES
+# =====================================
 node_modules/
 client/node_modules/
 server/node_modules/
 
-# Build files
+# =====================================
+# BUILD OUTPUT
+# =====================================
+dist/
+build/
 client/dist/
+server/dist/
+
+# =====================================
+# LOG FILES
+# =====================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =====================================
+# OPERATING SYSTEM FILES
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# EDITOR & IDE FILES
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# TEMPORARY FILES
+# =====================================
+*.tmp
+*.temp
+.cache/
+.temp/
+
+# =====================================
+# TEST & COVERAGE OUTPUT
+# =====================================
+coverage/
+.nyc_output/
+
+# =====================================
+# OPTIONAL LOCAL DATABASE FILES
+# =====================================
+*.sqlite
+*.sqlite3
+*.db
