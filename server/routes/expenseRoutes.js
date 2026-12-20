@@ -20,8 +20,6 @@ router.post('/', async (req, res) => {
     }
 });
 
-module.exports = router;
-
 // READ all expenses
 router.get('/', async (req, res) => {
     try {
@@ -86,3 +84,5 @@ router.delete('/:id', async (req, res) => {
         });
     }
 });
+
+module.exports = router;
