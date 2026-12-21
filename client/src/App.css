@@ -265,3 +265,116 @@ form .add-button {
     flex-direction: column;
   }
 }
+/* Search and filter section */
+.filter-container {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.filter-container input,
+.filter-container select {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: white;
+}
+
+.filter-container input:focus,
+.filter-container select:focus {
+  outline: none;
+  border-color: #198754;
+}
+
+@media (max-width: 600px) {
+  .filter-container {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+
+/* Expense cards container */
+.expense-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 220px);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Square expense card */
+.expense-item {
+  width: 220px;
+  height: 220px;
+  background-color: white;
+  padding: 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  margin: 0;
+}
+
+/* Category */
+.expense-category {
+  display: inline-block;
+  background-color: #e5f3eb;
+  color: #198754;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Title */
+.expense-item h3 {
+  color: #333;
+  font-size: 17px;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+/* Amount */
+.expense-item .expense-amount {
+  color: #198754;
+  font-size: 23px;
+  margin: 5px 0;
+}
+
+/* Date */
+.expense-item .expense-date {
+  color: #777;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Buttons */
+.expense-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.expense-actions button {
+  flex: 1;
+  padding: 8px 4px;
+  font-size: 12px;
+}
+
+/* Responsive design */
+@media (max-width: 800px) {
+  .expense-grid {
+    grid-template-columns: repeat(2, 220px);
+  }
+}
+
+@media (max-width: 500px) {
+  .expense-grid {
+    grid-template-columns: repeat(1, 220px);
+  }
+}
