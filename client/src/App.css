@@ -1,7 +1,10 @@
+
+/* Apply to all elements */
 * {
   box-sizing: border-box;
 }
 
+/* General page styling */
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -9,12 +12,14 @@ body {
   color: #222;
 }
 
+/* Main application container */
 .app-container {
   width: 90%;
   max-width: 850px;
   margin: 40px auto;
 }
 
+/* Header */
 header {
   text-align: center;
   margin-bottom: 30px;
@@ -30,67 +35,18 @@ header p {
   color: #666;
 }
 
+/* Headings */
 h2 {
   margin-top: 25px;
   color: #333;
 }
 
-form {
+/* Expense form */
+.expense-form-container {
   background: white;
   padding: 25px;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-}
-
-input,
-select {
-  width: 100%;
-  padding: 12px;
-  margin: 8px 0;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  font-size: 15px;
-}
-
-button {
-  padding: 10px 16px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 14px;
-}
-
-button[type="submit"] {
-  background-color: #198754;
-  color: white;
-}
-
-button[type="submit"]:hover {
-  background-color: #146c43;
-}
-
-.expense-item {
-  background: white;
-  padding: 18px;
-  margin: 12px 0;
-  border-radius: 8px;
-  border: 1px solid #e5e5e5;
-}
-
-.expense-item h3 {
-  margin-top: 0;
-}
-
-.delete-button {
-  background-color: #dc3545;
-  color: white;
-}
-
-@media (max-width: 600px) {
-  .app-container {
-    width: 94%;
-    margin: 20px auto;
-  }
 }
 
 form label {
@@ -105,35 +61,45 @@ form input,
 form select {
   display: block;
   width: 100%;
+  padding: 12px;
   margin: 0 0 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
 }
 
-form button {
+form input:focus,
+form select:focus {
+  border-color: #198754;
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-button,
+.update-button {
+  background-color: #198754;
+  color: white;
+}
+
+.add-button:hover,
+.update-button:hover {
+  background-color: #146c43;
+}
+
+form .add-button {
   width: 100%;
   margin-top: 10px;
 }
 
-.expense-item h3 {
-  color: #198754;
-  margin-bottom: 10px;
-  font-size: 18px;
-}
-
-.expense-item p {
-  color: #555;
-  margin: 8px 0;
-  font-size: 14px;
-}
-
-.expense-item .delete-button {
-  margin-top: 10px;
-  transition: background-color 0.2s;
-}
-
-.expense-item .delete-button:hover {
-  background-color: #b02a37;
-}
-
+/* Total expenses section */
 .total-card {
   background-color: white;
   padding: 22px;
@@ -153,4 +119,149 @@ form button {
   color: #198754;
   font-size: 28px;
   margin: 10px 0 0;
+}
+
+/* Individual expense card */
+.expense-item {
+  background: white;
+  padding: 18px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+}
+
+.expense-item h3 {
+  color: #198754;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.expense-item p {
+  color: #555;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+/* Edit button */
+.edit-button {
+  background-color: #198754;
+  color: white;
+  margin-top: 10px;
+  margin-right: 8px;
+}
+
+.edit-button:hover {
+  background-color: #146c43;
+}
+
+/* Delete button */
+.delete-button {
+  background-color: #dc3545;
+  color: white;
+  margin-top: 10px;
+}
+
+.delete-button:hover {
+  background-color: #b02a37;
+}
+
+/* Edit popup background */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  z-index: 1000;
+}
+
+/* Edit popup box */
+.modal-content {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header h2 {
+  margin: 0;
+  color: #198754;
+}
+
+.modal-subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Close popup button */
+.close-button {
+  background: none;
+  color: #555;
+  font-size: 25px;
+  padding: 0 5px;
+}
+
+.close-button:hover {
+  color: #dc3545;
+}
+
+/* Popup action buttons */
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.modal-actions button {
+  flex: 1;
+}
+
+.cancel-button {
+  background-color: #e9ecef;
+  color: #333;
+}
+
+.cancel-button:hover {
+  background-color: #d6d8db;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+  .app-container {
+    width: 94%;
+    margin: 20px auto;
+  }
+
+  header h1 {
+    font-size: 27px;
+  }
+
+  .expense-form-container {
+    padding: 18px;
+  }
+
+  .modal-content {
+    padding: 20px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
 }
